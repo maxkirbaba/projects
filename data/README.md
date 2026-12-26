@@ -8,7 +8,7 @@ Download only the dataset needed by your notebook. Unzip it and place the indica
 |---|---|---|
 | [Melbourne Housing Snapshot](https://www.kaggle.com/datasets/dansbecker/melbourne-housing-snapshot) | `data/melbourne/melb_data.csv` | Tree and forest regression examples |
 | [Titanic](https://www.kaggle.com/competitions/titanic/data) | `data/titanic/train.csv` | Classification template |
-| [House Prices](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data) | `data/housing_prices/train.csv` | Regression template |
+| [House Prices](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data) | `data/housing_prices/train.csv` | [Regularization](../08_regularization/house_prices.ipynb) and the regression template |
 
 Follow Kaggle's sign-in and competition instructions if prompted. For your own CSV, edit the settings in the first code cell of the chosen template. Local dataset files are ignored by Git.
 

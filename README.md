@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md) · [Notebook templates](templates/README.md) · [Data setup](data/README.md)
 
-A collection of 14 Python notebooks on supervised learning. The exercises start with small NumPy implementations, compare them with scikit-learn and examine the mistakes models make. The notebooks are in Russian.
+A collection of 15 Python notebooks on supervised learning. The exercises start with small NumPy implementations, compare them with scikit-learn and examine the mistakes models make. The notebooks are in Russian.
 
 **A short tour.** Start with [gradient descent](01_linear_regression/gradient_descent.ipynb) to see how parameters change during training. Open [decision trees](05_decision_trees/decision_tree.ipynb) to follow a split from the Gini criterion to a fitted model. Finish with [feature engineering](07_feature_engineering/feature_engineering.ipynb) to see why a feature must be available at prediction time. These three examples run without Kaggle files.
 
@@ -17,6 +17,7 @@ A collection of 14 Python notebooks on supervised learning. The exercises start 
 | 05 · Decision trees | Split criteria, permutation importance and leaf limits | [Tree splits](05_decision_trees/decision_tree.ipynb) · [Melbourne Housing](05_decision_trees/melbourne_housing.ipynb) |
 | 06 · Ensembles | Bagging, boosting, voting and stacking | [Ensembles](06_ensembles_and_boosting/ensembles.ipynb) · [Melbourne random forest](06_ensembles_and_boosting/random_forest.ipynb) |
 | 07 · Feature engineering | Baselines, target encoding, time-aware features and selection within CV | [Baseline](07_feature_engineering/breast_cancer.ipynb) · [Feature experiments](07_feature_engineering/feature_engineering.ipynb) |
+| 08 · Regularization | Predicting sale prices, comparing Ridge, Lasso and Elastic Net with gradient boosting, and analyzing errors by quality rating | [House Prices](08_regularization/house_prices.ipynb) |
 
 ## Start a new experiment
 
@@ -36,4 +37,4 @@ python -m pip install -r requirements.txt
 
 Open a notebook in VS Code with the Jupyter extension. Choose the `.venv` kernel and run all cells from the top. Each notebook starts independently. Use the repository root or the notebook folder as the working directory.
 
-Most lessons generate their own examples or use built-in datasets. California Housing downloads on first use. The two Melbourne exercises and the default template examples use local CSVs. See [data sources and file paths](data/README.md).
+Most lessons generate their own examples or use built-in datasets. California Housing downloads on first use. The Melbourne exercises, House Prices and the default template examples use local CSVs. See [data sources and file paths](data/README.md).
