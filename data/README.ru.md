@@ -8,7 +8,7 @@
 |---|---|---|
 | [Melbourne Housing Snapshot](https://www.kaggle.com/datasets/dansbecker/melbourne-housing-snapshot) | `data/melbourne/melb_data.csv` | Дерево и случайный лес для регрессии |
 | [Titanic](https://www.kaggle.com/competitions/titanic/data) | `data/titanic/train.csv` | Шаблон классификации |
-| [House Prices](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data) | `data/housing_prices/train.csv` | Шаблон регрессии |
+| [House Prices](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data) | `data/housing_prices/train.csv` | [Регуляризация](../08_regularization/house_prices.ipynb) и шаблон регрессии |
 
 Если потребуется, войдите на Kaggle и следуйте инструкциям соревнования. Для своего CSV измените настройки в первой ячейке с кодом выбранного шаблона. Git игнорирует локальные файлы с данными.
 
